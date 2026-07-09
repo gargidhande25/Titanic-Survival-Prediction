@@ -1,0 +1,47 @@
+# Titanic Survival Prediction
+
+## Objective
+
+This project predicts whether a passenger survived the Titanic disaster using machine learning.
+
+## Dataset
+
+Titanic Survival Dataset
+
+## Algorithms Used
+
+- Logistic Regression
+- Decision Tree
+- Random Forest
+
+## Feature Engineering
+
+- Extracted passenger titles
+- Created FamilySize
+- Created CabinPresent feature
+
+## Evaluation Metrics
+
+- Accuracy
+- Precision
+- Recall
+- Confusion Matrix
+
+## Model File
+
+titanic_model.pkl
+
+## Run Prediction
+
+```bash
+python inference.py
+```
+
+## Required Packages
+
+- pandas
+- numpy
+- matplotlib
+- seaborn
+- scikit-learn
+- joblib
